@@ -2,8 +2,13 @@
 
 ![Python](https://img.shields.io/badge/python-3.8+-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
+[![Stars](https://img.shields.io/github/stars/Lullice-THU/apitest?style=social)](https://github.com/Lullice-THU/apitest/stargazers)
 
 高效的API测试和监控工具。
+
+## ⭐ 如果对你有帮助
+
+请给我们点个 Star ⭐
 
 ## 功能
 
